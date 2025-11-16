@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  .parent {
+    font-size: 32px;
+    background: #eee;
+    padding: 20px;
+  }
+
+  .child-em {
+    font-size: 2em;
+    background: #c3f3c3;
+    padding: 1em;
+  }
+
+  .child-rem {
+    font-size: 2rem;
+    background: #f3c3c3;
+    padding: 1rem;
+  }
+</style>
+</head>
+<body>
+
+<div class="parent">
+  <p>Parent font-size: 20px</p>
+
+  <div class="child-em">
+    Saya memakai <strong>2em</strong><br>
+    Ukuran saya mengikuti parent!
+  </div>
+
+  <br>
+
+  <div class="child-rem">
+    Saya memakai <strong>2rem</strong><br>
+    Ukuran saya tetap mengikuti root (html)!
+  </div>
+</div>
+
+<div class="parent" style="font-size: 16px; background:#e6e6ff; margin-top:20px;">
+  Parent 16px
+
+  <div class="child-level-1" style="font-size: 1.5em; background:#d1d1ff; padding:10px;">
+    Child Level 1 (1.5em)
+
+    <div class="child-level-2" style="font-size: 1.5em; background:#b8b8ff; padding:10px;">
+      Child Level 2 (1.5em × parent × parent)
+    </div>
+
+  </div>
+</div>
+
+<div style="font: size 16rem; margin-top:20px; background:#ffe9c4; padding:rem;">
+  Box dengan padding 1rem (stabil)
+</div>
+
+<div style="font-size:30px; margin-top:20px; background:#ffd8d8; padding:1rem; border: 1rem solid black;">
+  Box dengan padding 1rem (tetap sama)
+
+</div>
+
+</body>
+</html>
